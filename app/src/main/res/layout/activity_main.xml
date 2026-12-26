@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="AdStripper"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="اختر ملف APK لبدء فحص وإزالة الإعلانات"
+        android:textAlignment="center"
+        android:layout_marginTop="16dp"
+        android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/btnSelectApk"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="اختيار ملف APK"
+        android:layout_marginTop="32dp" />
+
+    <Button
+        android:id="@+id/btnPatchApk"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="حذف الإعلانات وحفظ APK جديد"
+        android:enabled="false"
+        android:layout_marginTop="12dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="24dp"
+        android:background="#1E1E1E"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/tvLog"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="> جاهز للعمل...\n"
+            android:textColor="#00FF7F"
+            android:fontFamily="monospace"
+            android:textSize="13sp" />
+    </ScrollView>
+
+</LinearLayout>
